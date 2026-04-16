@@ -1,0 +1,16 @@
+<group name="ml_bruteforce,custom,">
+    <rule id="100200" level="12">
+        <decoded_as>json</decoded_as>
+        <field name="event_type">ml_bruteforce_detection</field>
+        <field name="prediction">1</field>
+        <description>ML detected brute force attack</description>
+        <options>json</options>
+    </rule>
+  <rule id="100201" level="3">
+    <decoded_as>json</decoded_as>
+    <field name="event_type">ml_bruteforce_detection</field>
+    <field name="prediction">0</field>
+    <description>ML processed normal authentication event</description>
+    <group>ml_detection,</group>
+  </rule>
+</group>
